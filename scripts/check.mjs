@@ -16,7 +16,7 @@ for(const [width,height] of [[1366,768],[390,844],[768,1024],[1440,900],[1920,10
  page.on("response",r=>{if(r.status()>=400)issues.push(r.url())});
  await page.goto(url);const dock=page.locator("#primary-nav");
  assert.equal(await dock.locator(":scope > a,:scope > button").count(),5);
- async function enter(id,group){if(!await dock.isVisible())await page.locator(".mobile-trigger").click();if(group)await dock.getByRole("button",{name:group,exact:true}).click();await dock.locator('a[href="#'+id+'"]').click();if(id!=="home")await page.waitForSelector('.world-volume[data-room="'+id+'"]');assert(await page.locator("#"+id).isVisible())}
+ async function enter(id,group){if(!await dock.isVisible())await page.locator(".mobile-trigger").click();if(group)await dock.getByRole("button",{name:group,exact:true}).click();await dock.locator('a[href="#'+id+'"]').click();if(id!=="home")await page.waitForSelector('.world-volume[data-room="'+id+'"]');await page.locator("#"+id+":visible").waitFor();assert(await page.locator("#"+id).isVisible())}
  async function capture(id){await page.waitForTimeout(1200);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));if([1366,390].includes(width)||id==="home")await page.screenshot({path:folder+"/"+width+"-"+id+".jpg",quality:82})}
  await capture("home");
  for(const [id,group] of [["events","Events"],["gaming","Events"],["competitions","Events"],["schedule"],["gallery"],["about","More"],["partners","More"],["contact","More"]]){
