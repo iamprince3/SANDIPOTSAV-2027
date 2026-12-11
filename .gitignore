@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE & caches
+.vscode/
+.idea/
+.cache/
+
+# Archives & local development checkpoints
+*.zip
+*.mp4
+SANDIPOTSAV_PREMIUM_MATERIALS.zip
+SANDIPOTSAV_PREMIUM_MATERIALS_V2.zip
+MASTER_WEB_DEVELOPMENT_MATERIAL_LIBRARY.zip
+checkpoint-*.zip
+
+# Ephemeral test outputs
+docs/phase3/rooms/
+docs/phase3/regression.json
+/docs/screenshots/reference-*
