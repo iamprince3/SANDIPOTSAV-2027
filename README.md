@@ -26,6 +26,16 @@
 
 ---
 
+## Watch the festival walkthrough
+
+![Actual SANDIPOTSAV browser recording: homepage scroll, Cultural Arena and Immersive Gallery](docs/screenshots/preview.gif)
+
+[Browse the screenshot gallery](docs/screenshots/README.md) · [Read the engineering case study](docs/CASE-STUDY.md) · [Review the browser verification](docs/development/VERIFICATION.md)
+
+This independently built concept shows how a festival can combine ordinary browser navigation with optional spatial rooms. Dates, registration and event information are illustrative; this is not an official event site.
+
+---
+
 ## Project Overview
 
 **SANDIPOTSAV 2027** is an independently developed, open-source **immersive 3D college festival website concept** and customizable event website template built with **React, TypeScript, Vite, Three.js, GSAP, and WebGL**.
@@ -33,28 +43,6 @@
 The goal of this project is to reimagine conventional college event websites as cohesive digital environments—combining a normal-flow cinematic landing story with on-demand spatial 3D chambers, scroll-damped camera travel, custom GLSL shaders, interactive media galleries, and a centralized data model (`src/data.ts`) that other developers can adapt for their own college festivals, conferences, or creative showcases.
 
 > **Disclaimer:** This is an **unofficial, independent design and engineering concept** referencing Sandip University (Nashik) and publicly documented 2026 festival themes. It is **not** an official university website, carries no institutional affiliation or endorsement, and presents illustrative 2027 dates, event schedules, and demo registration flows.
-
----
-
-## Project Preview
-
-<div align="center">
-
-<img src="docs/screenshots/01-homepage.webp" alt="SANDIPOTSAV 2027 Cinematic Homepage" width="92%" />
-
-<br />
-
-*Cinematic arrival hero (`#home`) featuring the floating-academy panorama, character-staggered Cinzel display typography, and shared top navigation dock.*
-
-<br />
-
-<img src="docs/screenshots/preview.gif" alt="Genuine animated walkthrough of SANDIPOTSAV 2027 homepage scroll, Cultural Arena, and Immersive Gallery" width="84%" />
-
-<br />
-
-*Genuine 8-second capture showing native homepage parallax scroll, morphing Events dropdown navigation, Cultural Arena 3D camera entry, and the Immersive Gallery.*
-
-</div>
 
 ---
 
