@@ -30,6 +30,8 @@
 
 ![Actual SANDIPOTSAV browser recording: homepage scroll, Cultural Arena and Immersive Gallery](docs/screenshots/preview.gif)
 
+[Download the MP4 preview](docs/screenshots/preview.mp4)
+
 [Browse the screenshot gallery](docs/screenshots/README.md) · [Read the engineering case study](docs/CASE-STUDY.md) · [Review the browser verification](docs/development/VERIFICATION.md)
 
 This independently built concept shows how a festival can combine ordinary browser navigation with optional spatial rooms. Dates, registration and event information are illustrative; this is not an official event site.
